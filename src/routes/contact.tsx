@@ -50,7 +50,7 @@ function Contact() {
       <section className="hero-bg">
         <div className="mx-auto max-w-4xl px-4 py-16 md:py-24 text-center animate-fade-up">
           <div className="inline-flex rounded-full border border-[var(--cyan)]/30 bg-[var(--cyan)]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[var(--cyan)]">Contact</div>
-          <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-[var(--brand)]">Get a technician on the way</h1>
+          <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-white">Get a technician on the way</h1>
           <p className="mt-4 text-lg text-[var(--muted-foreground)]">Available 24/7 across Lahore. Call, WhatsApp or send us a message and we'll respond within minutes.</p>
         </div>
       </section>

@@ -22,7 +22,7 @@ function About() {
       <section className="hero-bg">
         <div className="mx-auto max-w-4xl px-4 py-16 md:py-24 text-center animate-fade-up">
           <div className="inline-flex rounded-full border border-[var(--cyan)]/30 bg-[var(--cyan)]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[var(--cyan)]">About Us</div>
-          <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-[var(--brand)]">Lahore's trusted repair partner since day one</h1>
+          <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-white">Lahore's trusted repair partner since day one</h1>
           <p className="mt-4 text-lg text-[var(--muted-foreground)]">Expert Cooling Zone is a locally-owned, FBR-registered HVAC and home appliance repair company based on Barki Road, Bao Wala. We keep Lahore's homes cool, safe and running — round the clock.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <CallButton size="lg" />
