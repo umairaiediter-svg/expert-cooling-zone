@@ -66,7 +66,7 @@
   --amber: oklch(0.72 0.19 45);
   --amber-foreground: oklch(0.15 0.02 60);
   --shadow-card: 0 10px 30px -12px oklch(0.21 0.04 265 / 0.15);
-  --gradient-hero: radial-gradient(1100px 600px at 8% 0%, oklch(0.62 0.16 232 / 0.22), transparent 60%), radial-gradient(900px 500px at 95% 15%, oklch(0.72 0.19 45 / 0.14), transparent 60%), linear-gradient(180deg, oklch(0.985 0.005 240), oklch(0.97 0.012 240));
+  --gradient-hero: radial-gradient(900px 500px at 90% 10%, oklch(0.72 0.19 45 / 0.20), transparent 60%), radial-gradient(1200px 700px at 10% 90%, oklch(0.55 0.18 232 / 0.28), transparent 65%), linear-gradient(160deg, oklch(0.22 0.05 250), oklch(0.16 0.04 255) 55%, oklch(0.12 0.03 260));
 }
 
 @layer base {
