@@ -21,11 +21,11 @@ export function ServicePage({ eyebrow, title, subtitle, image, bullets, sections
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-24 lg:grid-cols-2">
           <div className="animate-fade-up">
             <div className="inline-flex rounded-full border border-[var(--cyan)]/30 bg-[var(--cyan)]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[var(--cyan)]">{eyebrow}</div>
-            <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-[var(--brand)]">{title}</h1>
-            <p className="mt-4 text-lg text-[var(--muted-foreground)]">{subtitle}</p>
+            <h1 className="mt-4 text-4xl md:text-5xl font-extrabold tracking-tight text-white">{title}</h1>
+            <p className="mt-4 text-lg text-white/80">{subtitle}</p>
             <ul className="mt-6 grid grid-cols-1 gap-2 sm:grid-cols-2">
               {bullets.map((b) => (
-                <li key={b} className="flex items-start gap-2 text-sm">
+                <li key={b} className="flex items-start gap-2 text-sm text-white/90">
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[var(--cyan)]/15 text-[var(--cyan)]"><Check className="h-3.5 w-3.5" /></span>
                   {b}
                 </li>
