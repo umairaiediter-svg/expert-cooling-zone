@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Check, Star, Clock, ShieldCheck, Wrench, Zap, Snowflake, Refrigerator, WashingMachine, Plug, Store, ArrowRight, Phone } from "lucide-react";
 import heroImg from "@/assets/hero-ac.jpg";
+import heroBg from "@/assets/hero-bg.webp";
 import fridgeImg from "@/assets/fridge.jpg";
 import washingImg from "@/assets/washing.jpg";
 import electricianImg from "@/assets/electrician.jpg";
@@ -67,16 +68,19 @@ function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="hero-bg">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-14 md:py-24 lg:grid-cols-[1.05fr_1fr]">
-          <div className="animate-fade-up">
+      <section
+        className="relative bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `linear-gradient(90deg, rgba(15,23,42,0.82) 0%, rgba(15,23,42,0.55) 55%, rgba(15,23,42,0.25) 100%), url(${heroBg})` }}
+      >
+        <div className="mx-auto max-w-7xl px-4 py-20 md:py-28 lg:py-32">
+          <div className="animate-fade-up max-w-2xl text-white">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-[var(--cyan)]/30 bg-[var(--cyan)]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[var(--cyan)]">
               <span className="h-2 w-2 rounded-full bg-[var(--cyan)] animate-pulse" /> 24/7 in Lahore · Same-day service
             </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[var(--brand)] leading-[1.05]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.05]">
               Professional HVAC & Home Appliance <span className="text-[var(--cyan)]">Repair Services</span> in Lahore
             </h1>
-            <p className="mt-5 text-lg text-[var(--muted-foreground)] max-w-xl">
+            <p className="mt-5 text-lg text-white/85 max-w-xl">
               Fast 24/7 same-day repair, gas refilling, and maintenance at your doorstep. AC, fridge, washing machine and certified electrician work — done right, the first time.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -85,21 +89,8 @@ function Home() {
             </div>
             <div className="mt-8 flex flex-wrap gap-2">
               {["FBR Registered", "24/7 Availability", "8-Min Response", "Zero Hidden Charges"].map((b) => (
-                <span key={b} className="rounded-full border bg-[var(--card)] px-3 py-1.5 text-xs font-semibold text-[var(--brand)] shadow-sm">✓ {b}</span>
+                <span key={b} className="rounded-full border border-white/20 bg-white/10 backdrop-blur px-3 py-1.5 text-xs font-semibold text-white shadow-sm">✓ {b}</span>
               ))}
-            </div>
-          </div>
-          <div className="relative animate-fade-up">
-            <div className="overflow-hidden rounded-3xl border shadow-2xl">
-              <img src={heroImg} alt="Expert technician repairing an inverter split AC in Lahore" width={1600} height={1100} className="h-full w-full object-cover" />
-            </div>
-            <div className="animate-float absolute -left-4 top-8 hidden rounded-2xl border bg-[var(--card)] p-3 shadow-xl sm:flex sm:items-center sm:gap-2">
-              <span className="grid h-9 w-9 place-items-center rounded-xl bg-[var(--amber)]/15 text-[var(--amber)]"><Clock className="h-5 w-5" /></span>
-              <div className="text-xs"><div className="font-bold text-[var(--brand)]">8 min avg</div><div className="text-[var(--muted-foreground)]">Response time</div></div>
-            </div>
-            <div className="animate-float absolute -right-4 bottom-6 hidden rounded-2xl border bg-[var(--card)] p-3 shadow-xl sm:flex sm:items-center sm:gap-2" style={{ animationDelay: "1s" }}>
-              <span className="grid h-9 w-9 place-items-center rounded-xl bg-[var(--cyan)]/15 text-[var(--cyan)]"><ShieldCheck className="h-5 w-5" /></span>
-              <div className="text-xs"><div className="font-bold text-[var(--brand)]">Warranty</div><div className="text-[var(--muted-foreground)]">On every repair</div></div>
             </div>
           </div>
         </div>
