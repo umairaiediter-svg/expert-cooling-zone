@@ -9,24 +9,19 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as PoliciesRouteImport } from './routes/policies'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as ServicesWashingMachineRouteImport } from './routes/services.washing-machine'
-import { Route as ServicesFridgeRepairRouteImport } from './routes/services.fridge-repair'
-import { Route as ServicesElectricianRouteImport } from './routes/services.electrician'
-import { Route as ServicesBuySellRouteImport } from './routes/services.buy-sell'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as PoliciesRouteImport } from './routes/policies'
 import { Route as ServicesAcRepairRouteImport } from './routes/services.ac-repair'
+import { Route as ServicesBuySellRouteImport } from './routes/services.buy-sell'
+import { Route as ServicesElectricianRouteImport } from './routes/services.electrician'
+import { Route as ServicesFridgeRepairRouteImport } from './routes/services.fridge-repair'
+import { Route as ServicesWashingMachineRouteImport } from './routes/services.washing-machine'
 
-const PoliciesRoute = PoliciesRouteImport.update({
-  id: '/policies',
-  path: '/policies',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -34,24 +29,19 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesWashingMachineRoute = ServicesWashingMachineRouteImport.update({
-  id: '/services/washing-machine',
-  path: '/services/washing-machine',
+const PoliciesRoute = PoliciesRouteImport.update({
+  id: '/policies',
+  path: '/policies',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesFridgeRepairRoute = ServicesFridgeRepairRouteImport.update({
-  id: '/services/fridge-repair',
-  path: '/services/fridge-repair',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ServicesElectricianRoute = ServicesElectricianRouteImport.update({
-  id: '/services/electrician',
-  path: '/services/electrician',
+const ServicesAcRepairRoute = ServicesAcRepairRouteImport.update({
+  id: '/services/ac-repair',
+  path: '/services/ac-repair',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesBuySellRoute = ServicesBuySellRouteImport.update({
@@ -59,9 +49,19 @@ const ServicesBuySellRoute = ServicesBuySellRouteImport.update({
   path: '/services/buy-sell',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesAcRepairRoute = ServicesAcRepairRouteImport.update({
-  id: '/services/ac-repair',
-  path: '/services/ac-repair',
+const ServicesElectricianRoute = ServicesElectricianRouteImport.update({
+  id: '/services/electrician',
+  path: '/services/electrician',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesFridgeRepairRoute = ServicesFridgeRepairRouteImport.update({
+  id: '/services/fridge-repair',
+  path: '/services/fridge-repair',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesWashingMachineRoute = ServicesWashingMachineRouteImport.update({
+  id: '/services/washing-machine',
+  path: '/services/washing-machine',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -149,18 +149,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/policies': {
-      id: '/policies'
-      path: '/policies'
-      fullPath: '/policies'
-      preLoaderRoute: typeof PoliciesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -170,32 +163,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services/washing-machine': {
-      id: '/services/washing-machine'
-      path: '/services/washing-machine'
-      fullPath: '/services/washing-machine'
-      preLoaderRoute: typeof ServicesWashingMachineRouteImport
+    '/policies': {
+      id: '/policies'
+      path: '/policies'
+      fullPath: '/policies'
+      preLoaderRoute: typeof PoliciesRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services/fridge-repair': {
-      id: '/services/fridge-repair'
-      path: '/services/fridge-repair'
-      fullPath: '/services/fridge-repair'
-      preLoaderRoute: typeof ServicesFridgeRepairRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/services/electrician': {
-      id: '/services/electrician'
-      path: '/services/electrician'
-      fullPath: '/services/electrician'
-      preLoaderRoute: typeof ServicesElectricianRouteImport
+    '/services/ac-repair': {
+      id: '/services/ac-repair'
+      path: '/services/ac-repair'
+      fullPath: '/services/ac-repair'
+      preLoaderRoute: typeof ServicesAcRepairRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/buy-sell': {
@@ -205,11 +191,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesBuySellRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services/ac-repair': {
-      id: '/services/ac-repair'
-      path: '/services/ac-repair'
-      fullPath: '/services/ac-repair'
-      preLoaderRoute: typeof ServicesAcRepairRouteImport
+    '/services/electrician': {
+      id: '/services/electrician'
+      path: '/services/electrician'
+      fullPath: '/services/electrician'
+      preLoaderRoute: typeof ServicesElectricianRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/fridge-repair': {
+      id: '/services/fridge-repair'
+      path: '/services/fridge-repair'
+      fullPath: '/services/fridge-repair'
+      preLoaderRoute: typeof ServicesFridgeRepairRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/washing-machine': {
+      id: '/services/washing-machine'
+      path: '/services/washing-machine'
+      fullPath: '/services/washing-machine'
+      preLoaderRoute: typeof ServicesWashingMachineRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -229,3 +229,13 @@ const rootRouteChildren: RootRouteChildren = {
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
